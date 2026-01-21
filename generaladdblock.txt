@@ -1,41 +1,71 @@
 # Toolz Adblock Test – Tracker & Ad Network Blocklist
-# Source: adblock.turtlecute.org test
+# Source: adblock.turtlecute.org + custom scan
 # Purpose: block ads, analytics, social trackers, OEM spyware
-# Maintained by: <your-name>
+# Maintained by: Toolz
 
+# -----------------------------
+# Generic Ad / Script Files
+# -----------------------------
 ads.js
 pagead.js
 
+# -----------------------------
+# Amazon Ads / AWS Tracking
+# -----------------------------
+amazon-adsystem.com
+aax.amazon-adsystem.com
+aan.amazon.com
 adtago.s3.amazonaws.com
 analyticsengine.s3.amazonaws.com
 analytics.s3.amazonaws.com
 advice-ads.s3.amazonaws.com
 
+# -----------------------------
+# Google / DoubleClick / AdSense
+# -----------------------------
 ad.doubleclick.net
 static.doubleclick.net
 m.doubleclick.net
 stats.g.doubleclick.net
-
+mediavisor.doubleclick.net
 pagead2.googlesyndication.com
-adservice.google.com
 pagead2.googleadservices.com
+pagead.l.doubleclick.net
+adservice.google.com
+googleadservices.com
 afs.googlesyndication.com
+tpc.googlesyndication.com
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net
 
+# -----------------------------
+# Media.net
+# -----------------------------
+media.net
+static.media.net
+contextual.media.net
+adservetx.media.net
+
+# -----------------------------
+# AdColony
+# -----------------------------
 ads30.adcolony.com
 adc3-launch.adcolony.com
 events3alt.adcolony.com
 wd.adcolony.com
 
-mediavisor.doubleclick.net
-static.media.net
-media.net
-adservetx.media.net
-
+# -----------------------------
+# Analytics – Google
+# -----------------------------
 analytics.google.com
 click.googleanalytics.com
 google-analytics.com
 ssl.google-analytics.com
+www.google-analytics.com
 
+# -----------------------------
+# Mouseflow
+# -----------------------------
 mouseflow.com
 cdn.mouseflow.com
 o2.mouseflow.com
@@ -44,6 +74,9 @@ api.mouseflow.com
 tools.mouseflow.com
 cdn-test.mouseflow.com
 
+# -----------------------------
+# Hotjar
+# -----------------------------
 adm.hotjar.com
 identify.hotjar.com
 insights.hotjar.com
@@ -51,12 +84,24 @@ script.hotjar.com
 surveys.hotjar.com
 careers.hotjar.com
 events.hotjar.io
+static.hotjar.com
+vars.hotjar.com
+in.hotjar.com
 
+# -----------------------------
+# Freshmarketer / Clarity
+# -----------------------------
 freshmarketer.com
 claritybt.freshmarketer.com
 fwtracks.freshmarketer.com
 stats.wp.com
+clarity.ms
+c.clarity.ms
+s.clarity.ms
 
+# -----------------------------
+# Lucky Orange
+# -----------------------------
 luckyorange.com
 api.luckyorange.com
 realtime.luckyorange.com
@@ -66,26 +111,53 @@ upload.luckyorange.net
 cs.luckyorange.net
 settings.luckyorange.net
 
+# -----------------------------
+# Bugsnag / Sentry / Error Trackers
+# -----------------------------
 notify.bugsnag.com
 sessions.bugsnag.com
 api.bugsnag.com
 app.bugsnag.com
-
 browser.sentry-cdn.com
 app.getsentry.com
+bam.nr-data.net
 
+# -----------------------------
+# Facebook / Meta
+# -----------------------------
 pixel.facebook.com
 an.facebook.com
+connect.facebook.net
+graph.facebook.com
+tr.facebook.com
 
+# -----------------------------
+# Twitter / X
+# -----------------------------
 static.ads-twitter.com
 ads-api.twitter.com
+ads-api.x.com
+analytics.twitter.com
+ads.x.com
 
+# -----------------------------
+# LinkedIn
+# -----------------------------
 ads.linkedin.com
 analytics.pointdrive.linkedin.com
+snap.licdn.com
+px.ads.linkedin.com
 
+# -----------------------------
+# Reddit
+# -----------------------------
 events.reddit.com
 events.redditmedia.com
+d.reddit.com
 
+# -----------------------------
+# TikTok / ByteDance
+# -----------------------------
 ads-api.tiktok.com
 analytics.tiktok.com
 ads-sg.tiktok.com
@@ -93,23 +165,30 @@ analytics-sg.tiktok.com
 business-api.tiktok.com
 ads.tiktok.com
 log.byteoversea.com
+mon.byteoversea.com
+pangleglobal.com
 
+# -----------------------------
+# Pinterest
+# -----------------------------
 ads.pinterest.com
+ct.pinterest.com
 log.pinterest.com
 trk.pinterest.com
 
+# -----------------------------
+# YouTube / Google Video
+# -----------------------------
 ads.youtube.com
+s.youtube.com
+redirector.googlevideo.com
+youtubei.googleapis.com
 
+# -----------------------------
+# Yahoo / Oath
+# -----------------------------
 ads.yahoo.com
 analytics.yahoo.com
-
-extmaps-api.yandex.net
-appmetrica.yandex.ru
-adfstat.yandex.ru
-metrika.yandex.ru
-offerwall.yandex.net
-adfox.yandex.ru
-
 geo.yahoo.com
 udcm.yahoo.com
 analytics.query.yahoo.com
@@ -118,10 +197,159 @@ log.fc.yahoo.com
 gemini.yahoo.com
 adtech.yahooinc.com
 
+# -----------------------------
+# Yandex
+# -----------------------------
+extmaps-api.yandex.net
+appmetrica.yandex.ru
+adfstat.yandex.ru
+metrika.yandex.ru
+offerwall.yandex.net
+adfox.yandex.ru
+mc.yandex.ru
+
+# -----------------------------
+# Unity Ads
+# -----------------------------
 auction.unityads.unity3d.com
 webview.unityads.unity3d.com
 config.unityads.unity3d.com
 adserver.unityads.unity3d.com
+unityads.unity3d.com
+
+# -----------------------------
+# Criteo
+# -----------------------------
+static.criteo.net
+bidder.criteo.com
+
+# -----------------------------
+# Outbrain
+# -----------------------------
+outbrain.com
+log.outbrain.com
+widgets.outbrain.com
+odb.outbrain.com
+
+# -----------------------------
+# MGID
+# -----------------------------
+mgid.com
+cdn.mgid.com
+servicer.mgid.com
+
+# -----------------------------
+# Xandr / AppNexus
+# -----------------------------
+adnxs.com
+ib.adnxs.com
+secure.adnxs.com
+acdn.adnxs.com
+prebid.adnxs.com
+
+# -----------------------------
+# PubMatic
+# -----------------------------
+pubmatic.com
+ads.pubmatic.com
+image6.pubmatic.com
+hbopenbid.pubmatic.com
+
+# -----------------------------
+# OpenX
+# -----------------------------
+openx.net
+us-ads.openx.net
+rtb.openx.net
+u.openx.net
+
+# -----------------------------
+# Magnite / Rubicon
+# -----------------------------
+rubiconproject.com
+pixel.rubiconproject.com
+fastlane.rubiconproject.com
+
+# -----------------------------
+# Index Exchange / Casale
+# -----------------------------
+indexexchange.com
+casalemedia.com
+as.casalemedia.com
+cdn.indexexchange.com
+htlb.casalemedia.com
+
+# -----------------------------
+# Ad Verification
+# -----------------------------
+doubleverify.com
+cdn.doubleverify.com
+pixel.adsafeprotected.com
+static.adsafeprotected.com
+fw.adsafeprotected.com
+insightexpressai.com
+
+# -----------------------------
+# Fingerprinting / Identity
+# -----------------------------
+fingerprintjs.com
+fpjs.io
+api.fpjs.io
+bluekai.com
+crwdcntrl.net
+tapad.com
+id5-sync.com
+thetradedesk.com
+sync.mathtag.com
+pixel.mathtag.com
+prod.uidapi.com
+idsync.rlcdn.com
+api.rlcdn.com
+onetag-sys.com
+pippio.com
+permutive.com
+cdn.permutive.com
+
+# -----------------------------
+# Mobile Attribution
+# -----------------------------
+app.appsflyer.com
+appsflyer.com
+app.adjust.com
+adjust.com
+api2.branch.io
+bnc.lt
+kochava.com
+control.kochava.com
+singular.net
+
+# -----------------------------
+# Cryptominers / Malware / Popups
+# -----------------------------
+coinimp.com
+www.coinimp.com
+webminepool.com
+minero.cc
+mineralt.io
+jsecoin.com
+crypto-loot.org
+monerominer.rocks
+popads.net
+popcash.net
+propellerclick.com
+onclickads.net
+popmyads.com
+clickadu.com
+trafficjunky.net
+exoclick.com
+juicyads.com
+2giga.link
+greatis.com
+statdynamic.com
+
+# -----------------------------
+# OEM / Phone / Smart Device Telemetry
+# -----------------------------
 
 # Realme
 iot-eu-logser.realme.com
@@ -137,6 +365,7 @@ data.mistat.rus.xiaomi.com
 sdkconfig.ad.xiaomi.com
 sdkconfig.ad.intl.xiaomi.com
 tracking.rus.miui.com
+tracking.miui.com
 
 # Oppo
 adsfs.oppomobile.com
@@ -148,7 +377,7 @@ data.ads.oppomobile.com
 click.oneplus.cn
 open.oneplus.net
 
-# Apple analytics / ads
+# Apple
 iadsdk.apple.com
 metrics.icloud.com
 metrics.mzstatic.com
@@ -156,6 +385,7 @@ api-adservices.apple.com
 books-analytics-events.apple.com
 weather-analytics-events.apple.com
 notes-analytics-events.apple.com
+xp.apple.com
 
 # Huawei
 metrics.data.hicloud.com
@@ -164,6 +394,7 @@ grs.hicloud.com
 logservice.hicloud.com
 logservice1.hicloud.com
 logbak.hicloud.com
+ads.huawei.com
 
 # Samsung
 samsungads.com
@@ -171,3 +402,22 @@ smetrics.samsung.com
 nmetrics.samsung.com
 samsung-com.112.2o7.net
 analytics-api.samsunghealthcn.com
+config.samsungads.com
+
+# Microsoft / Windows
+settings-win.data.microsoft.com
+vortex.data.microsoft.com
+vortex-win.data.microsoft.com
+watson.telemetry.microsoft.com
+telemetry.microsoft.com
+
+# Roku / Smart TV
+logs.roku.com
+ads.roku.com
+ads.vizio.com
+tvinteractive.tv
+tvpixel.com
+
+# Android / Firebase
+app-measurement.com
+firebase-settings.crashlytics.com
